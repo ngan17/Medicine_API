@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Medicine_API",
+    "\\Medicine_API\\bin",
+    "\\Medicine_API\\bin\\Release",
+    "\\Medicine_API\\bin\\Release\\net8.0",
+    "\\Medicine_API\\obj",
+    "\\Medicine_API\\obj\\Debug",
+    "\\Medicine_API\\obj\\Debug\\net8.0",
+    "\\Medicine_API\\obj\\Debug\\net8.0\\ref",
+    "\\Medicine_API\\obj\\Debug\\net8.0\\refint"
+  ],
+  "SelectedNode": "\\Medicine_API\\Program.cs",
+  "PreviewInSolutionExplorer": false
+}

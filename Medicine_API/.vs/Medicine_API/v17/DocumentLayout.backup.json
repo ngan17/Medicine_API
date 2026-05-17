@@ -1,0 +1,290 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Medicine\\Medicine_API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA7A9C0-49CB-48BA-B252-2D5CA51C6032}|Medicine_API\\Medicine_API.csproj|d:\\medicine\\medicine_api\\medicine_api\\controllers\\customcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AA7A9C0-49CB-48BA-B252-2D5CA51C6032}|Medicine_API\\Medicine_API.csproj|solutionrelative:medicine_api\\controllers\\customcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA7A9C0-49CB-48BA-B252-2D5CA51C6032}|Medicine_API\\Medicine_API.csproj|d:\\medicine\\medicine_api\\medicine_api\\controllers\\medicinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AA7A9C0-49CB-48BA-B252-2D5CA51C6032}|Medicine_API\\Medicine_API.csproj|solutionrelative:medicine_api\\controllers\\medicinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA7A9C0-49CB-48BA-B252-2D5CA51C6032}|Medicine_API\\Medicine_API.csproj|d:\\medicine\\medicine_api\\medicine_api\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AA7A9C0-49CB-48BA-B252-2D5CA51C6032}|Medicine_API\\Medicine_API.csproj|solutionrelative:medicine_api\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA7A9C0-49CB-48BA-B252-2D5CA51C6032}|Medicine_API\\Medicine_API.csproj|d:\\medicine\\medicine_api\\medicine_api\\services\\interfaces\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AA7A9C0-49CB-48BA-B252-2D5CA51C6032}|Medicine_API\\Medicine_API.csproj|solutionrelative:medicine_api\\services\\interfaces\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA7A9C0-49CB-48BA-B252-2D5CA51C6032}|Medicine_API\\Medicine_API.csproj|d:\\medicine\\medicine_api\\medicine_api\\services\\interfaces\\imedicineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AA7A9C0-49CB-48BA-B252-2D5CA51C6032}|Medicine_API\\Medicine_API.csproj|solutionrelative:medicine_api\\services\\interfaces\\imedicineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA7A9C0-49CB-48BA-B252-2D5CA51C6032}|Medicine_API\\Medicine_API.csproj|d:\\medicine\\medicine_api\\medicine_api\\services\\medicineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AA7A9C0-49CB-48BA-B252-2D5CA51C6032}|Medicine_API\\Medicine_API.csproj|solutionrelative:medicine_api\\services\\medicineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA7A9C0-49CB-48BA-B252-2D5CA51C6032}|Medicine_API\\Medicine_API.csproj|d:\\medicine\\medicine_api\\medicine_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AA7A9C0-49CB-48BA-B252-2D5CA51C6032}|Medicine_API\\Medicine_API.csproj|solutionrelative:medicine_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA7A9C0-49CB-48BA-B252-2D5CA51C6032}|Medicine_API\\Medicine_API.csproj|d:\\medicine\\medicine_api\\medicine_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3AA7A9C0-49CB-48BA-B252-2D5CA51C6032}|Medicine_API\\Medicine_API.csproj|solutionrelative:medicine_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA7A9C0-49CB-48BA-B252-2D5CA51C6032}|Medicine_API\\Medicine_API.csproj|d:\\medicine\\medicine_api\\medicine_api\\dtos\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AA7A9C0-49CB-48BA-B252-2D5CA51C6032}|Medicine_API\\Medicine_API.csproj|solutionrelative:medicine_api\\dtos\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA7A9C0-49CB-48BA-B252-2D5CA51C6032}|Medicine_API\\Medicine_API.csproj|d:\\medicine\\medicine_api\\medicine_api\\dtos\\medicinedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AA7A9C0-49CB-48BA-B252-2D5CA51C6032}|Medicine_API\\Medicine_API.csproj|solutionrelative:medicine_api\\dtos\\medicinedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA7A9C0-49CB-48BA-B252-2D5CA51C6032}|Medicine_API\\Medicine_API.csproj|d:\\medicine\\medicine_api\\medicine_api\\entities\\medicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AA7A9C0-49CB-48BA-B252-2D5CA51C6032}|Medicine_API\\Medicine_API.csproj|solutionrelative:medicine_api\\entities\\medicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA7A9C0-49CB-48BA-B252-2D5CA51C6032}|Medicine_API\\Medicine_API.csproj|d:\\medicine\\medicine_api\\medicine_api\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AA7A9C0-49CB-48BA-B252-2D5CA51C6032}|Medicine_API\\Medicine_API.csproj|solutionrelative:medicine_api\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA7A9C0-49CB-48BA-B252-2D5CA51C6032}|Medicine_API\\Medicine_API.csproj|d:\\medicine\\medicine_api\\medicine_api\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AA7A9C0-49CB-48BA-B252-2D5CA51C6032}|Medicine_API\\Medicine_API.csproj|solutionrelative:medicine_api\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 16,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{be4d7042-ba3f-11d2-840e-00c04f9902c1}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerService.cs",
+              "DocumentMoniker": "D:\\Medicine\\Medicine_API\\Medicine_API\\Services\\CustomerService.cs",
+              "RelativeDocumentMoniker": "Medicine_API\\Services\\CustomerService.cs",
+              "ToolTip": "D:\\Medicine\\Medicine_API\\Medicine_API\\Services\\CustomerService.cs",
+              "RelativeToolTip": "Medicine_API\\Services\\CustomerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T01:34:50.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IMedicineService.cs",
+              "DocumentMoniker": "D:\\Medicine\\Medicine_API\\Medicine_API\\Services\\Interfaces\\IMedicineService.cs",
+              "RelativeDocumentMoniker": "Medicine_API\\Services\\Interfaces\\IMedicineService.cs",
+              "ToolTip": "D:\\Medicine\\Medicine_API\\Medicine_API\\Services\\Interfaces\\IMedicineService.cs",
+              "RelativeToolTip": "Medicine_API\\Services\\Interfaces\\IMedicineService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:08:21.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Medicine\\Medicine_API\\Medicine_API\\Program.cs",
+              "RelativeDocumentMoniker": "Medicine_API\\Program.cs",
+              "ToolTip": "D:\\Medicine\\Medicine_API\\Medicine_API\\Program.cs",
+              "RelativeToolTip": "Medicine_API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:15:53.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MedicineService.cs",
+              "DocumentMoniker": "D:\\Medicine\\Medicine_API\\Medicine_API\\Services\\MedicineService.cs",
+              "RelativeDocumentMoniker": "Medicine_API\\Services\\MedicineService.cs",
+              "ToolTip": "D:\\Medicine\\Medicine_API\\Medicine_API\\Services\\MedicineService.cs",
+              "RelativeToolTip": "Medicine_API\\Services\\MedicineService.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowDgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:08:13.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MedicineController.cs",
+              "DocumentMoniker": "D:\\Medicine\\Medicine_API\\Medicine_API\\Controllers\\MedicineController.cs",
+              "RelativeDocumentMoniker": "Medicine_API\\Controllers\\MedicineController.cs",
+              "ToolTip": "D:\\Medicine\\Medicine_API\\Medicine_API\\Controllers\\MedicineController.cs",
+              "RelativeToolTip": "Medicine_API\\Controllers\\MedicineController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:08:07.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CustomController.cs",
+              "DocumentMoniker": "D:\\Medicine\\Medicine_API\\Medicine_API\\Controllers\\CustomController.cs",
+              "RelativeDocumentMoniker": "Medicine_API\\Controllers\\CustomController.cs",
+              "ToolTip": "D:\\Medicine\\Medicine_API\\Medicine_API\\Controllers\\CustomController.cs",
+              "RelativeToolTip": "Medicine_API\\Controllers\\CustomController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAAC0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T01:44:15.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ICustomerService.cs",
+              "DocumentMoniker": "D:\\Medicine\\Medicine_API\\Medicine_API\\Services\\Interfaces\\ICustomerService.cs",
+              "RelativeDocumentMoniker": "Medicine_API\\Services\\Interfaces\\ICustomerService.cs",
+              "ToolTip": "D:\\Medicine\\Medicine_API\\Medicine_API\\Services\\Interfaces\\ICustomerService.cs",
+              "RelativeToolTip": "Medicine_API\\Services\\Interfaces\\ICustomerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T01:41:54.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Medicine\\Medicine_API\\Medicine_API\\appsettings.json",
+              "RelativeDocumentMoniker": "Medicine_API\\appsettings.json",
+              "ToolTip": "D:\\Medicine\\Medicine_API\\Medicine_API\\appsettings.json",
+              "RelativeToolTip": "Medicine_API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-17T01:46:17.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CustomerDTO.cs",
+              "DocumentMoniker": "D:\\Medicine\\Medicine_API\\Medicine_API\\DTOs\\CustomerDTO.cs",
+              "RelativeDocumentMoniker": "Medicine_API\\DTOs\\CustomerDTO.cs",
+              "ToolTip": "D:\\Medicine\\Medicine_API\\Medicine_API\\DTOs\\CustomerDTO.cs",
+              "RelativeToolTip": "Medicine_API\\DTOs\\CustomerDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T01:37:29.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MedicineDTO.cs",
+              "DocumentMoniker": "D:\\Medicine\\Medicine_API\\Medicine_API\\DTOs\\MedicineDTO.cs",
+              "RelativeDocumentMoniker": "Medicine_API\\DTOs\\MedicineDTO.cs",
+              "ToolTip": "D:\\Medicine\\Medicine_API\\Medicine_API\\DTOs\\MedicineDTO.cs",
+              "RelativeToolTip": "Medicine_API\\DTOs\\MedicineDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:28:23.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Medicine.cs",
+              "DocumentMoniker": "D:\\Medicine\\Medicine_API\\Medicine_API\\Entities\\Medicine.cs",
+              "RelativeDocumentMoniker": "Medicine_API\\Entities\\Medicine.cs",
+              "ToolTip": "D:\\Medicine\\Medicine_API\\Medicine_API\\Entities\\Medicine.cs",
+              "RelativeToolTip": "Medicine_API\\Entities\\Medicine.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAYwAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:32:42.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\Medicine\\Medicine_API\\Medicine_API\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "Medicine_API\\Entities\\Category.cs",
+              "ToolTip": "D:\\Medicine\\Medicine_API\\Medicine_API\\Entities\\Category.cs",
+              "RelativeToolTip": "Medicine_API\\Entities\\Category.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAUwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:05:32.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\Medicine\\Medicine_API\\Medicine_API\\Entities\\Customer.cs",
+              "RelativeDocumentMoniker": "Medicine_API\\Entities\\Customer.cs",
+              "ToolTip": "D:\\Medicine\\Medicine_API\\Medicine_API\\Entities\\Customer.cs",
+              "RelativeToolTip": "Medicine_API\\Entities\\Customer.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:05:19.569Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
